@@ -1,0 +1,106 @@
+
+/* Registration Section */
+.registration-section {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: #fff7f0;
+}
+
+/* Registration Container */
+.registration-container {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.10);
+}
+
+/* Heading */
+.registration-heading {
+    text-align: center;
+    color: #ff6500;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.registration-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+/* Input Groups */
+.registration-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 17px;
+}
+
+.registration-group label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 7px;
+}
+
+.registration-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.registration-group input:focus {
+    border-color: #ff6500;
+    box-shadow: 0 0 5px rgba(255, 101, 0, 0.2);
+}
+
+/* Register Button */
+.registration-submit-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #ff6500, #ff9900);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.registration-submit-btn:hover {
+    background: #e95700;
+    transform: translateY(-2px);
+}
+
+/* Login Link */
+.registration-login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.registration-login-link p {
+    color: #666;
+    font-size: 14px;
+}
+
+.registration-login-link a {
+    color: #ff6500;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.registration-login-link a:hover {
+    text-decoration: underline;
+}
+

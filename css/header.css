@@ -1,0 +1,60 @@
+/* Header */
+.main-header {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Header Container */
+.header-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 10px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.header-logo img {
+    width: 180px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Navigation */
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.header-nav a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.header-nav a:hover {
+    color: #ff6500;
+}
+
+/* Login Button */
+.header-nav .login-btn {
+    background: linear-gradient(135deg, #ff6500, #ff9900);
+    color: white;
+    padding: 11px 28px;
+    border-radius: 6px;
+}
+
+.header-nav .login-btn:hover {
+    background: #e95700;
+    color: white;
+}
+
