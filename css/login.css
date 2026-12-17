@@ -135,3 +135,19 @@
     text-decoration: underline;
 }
 
+.backtohome{
+    text-align: center;
+    margin-top: 15px;
+    
+}
+
+.backtohome a{
+ color: #ff6500;
+ text-decoration: none;
+ font-weight: bold;
+ font-size: 14px;
+}
+
+.backtohome a:hover{
+    text-decoration: underline;
+}
