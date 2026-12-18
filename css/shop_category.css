@@ -1,0 +1,46 @@
+#category_items {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+
+/* Category Card */
+.category-card {
+    width: 120px;
+    height: 120px;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+/* Card Hover */
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Category Image */
+.category-image {
+    width: 100%;
+    height: 80%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Category Name */
+.category-name {
+    font-size: 10px;
+    font-weight: 600;
+    color: #333;
+    text-transform: capitalize;
+    margin-top: 10px;
+}
