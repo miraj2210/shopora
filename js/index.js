@@ -4,9 +4,9 @@ import { fetchdata } from "./fetchapi.js"
 
 
 let images = [
-    "https://img.magnific.com/free-psd/black-friday-super-sale-facebook-cover-banner-template_120329-5177.jpg?semt=ais_hybrid&w=740&q=80",
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXPiHjJAzRLs--ob0jcId4UnwzieI629gce2baBHmWBeEB5SY8zHLjH75P&s=10", "https://img.magnific.com/free-vector/horizontal-banner-template-black-friday-sales_23-2150860326.jpg?semt=ais_hybrid&w=740&q=80",
-    "https://img.magnific.com/free-vector/gradient-shopping-discount-horizontal-sale-banner_23-2150321996.jpg?semt=ais_hybrid&w=740&q=80"
+    "https://cdn.scenesku.com/resources/holiday_general_ecommerce_hero_banner_blue_gifts_and_accessories.webp?w=2000",
+    "https://cdn.scenesku.com/resources/home_decor_hero_banner_minimal_interior.webp?w=2000", "https://cdn.scenesku.com/resources/holiday_general_ecommerce_hero_banner_dark_blue_tech_gifts.webp?w=2000",
+    "https://cdn.scenesku.com/resources/electronics_gaming_hero_banner_modern_tech_setup.webp?w=2000"
 ]
 
 let index = 0
@@ -85,7 +85,7 @@ setInterval(() => next(), 2000);
                
 
                 <div class="product-buttons">
-                    <button class="add-cart-btn">Add to Cart</button>
+                    <button class="add-cart-btn" >Add to Cart</button>
                     <button class="buy-now-btn">Buy Now</button>
                 </div>
             </div>
@@ -98,3 +98,9 @@ setInterval(() => next(), 2000);
     }
     `
 })()
+
+
+function addtocart(product){
+ console.log();
+ 
+}

@@ -6,7 +6,15 @@
     flex-wrap: wrap;
 }
 
+#shop_cat{
+    text-align: center;
+    padding: 40px 5%;
+}
 
+.shop_heading{
+margin-bottom: 30px;
+
+}
 
 /* Category Card */
 .category-card {
