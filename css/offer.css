@@ -1,0 +1,93 @@
+/* Offer Section */
+.offer-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 60px;
+    margin: 40px 5%;
+    background: linear-gradient(135deg, #fff0e6, #ffe0cc);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    max-height: 250px;
+}
+
+/* Discount Content */
+.offer-discount {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.offer-discount h1 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.discount-value {
+    font-size: 75px;
+    font-weight: 800;
+    color: #ff6b35;
+    line-height: 1;
+}
+
+.discount-text {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: #333;
+}
+
+/* Offer Details */
+.offer-content {
+    max-width: 300px;
+}
+
+.offer-content h2 {
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.offer-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #666;
+}
+
+/* Offer Button */
+.offer-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.offer-btn:hover {
+    background-color: #e65320;
+    transform: translateY(-4px);
+}
+
+/* Offer Image */
+.offer-image img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+}
+
+/* Arrow Icon */
+.offer-btn i {
+    margin-left: 8px;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
