@@ -10,7 +10,9 @@ document.querySelector("#registrationForm").addEventListener("submit", (e) => {
 
     let user = JSON.stringify(userdata)
     localStorage.setItem("user", user)
-    alert("user regestration succesfull.");
-
+      alert("user regestration succesfull.");
+    e.currentTarget.reset();
+    window.location.href = "./login.html";
+   
 })
 
